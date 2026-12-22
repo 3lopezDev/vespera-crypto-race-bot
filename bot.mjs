@@ -60,7 +60,7 @@ async function main() {
         side: leg.side,
         qty: leg.qty,
         type: 'market',
-        time_in_force: 'ioc',
+        time_in_force: 'gtc',
         position_effect: leg.effect,
       }),
     });
