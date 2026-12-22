@@ -1,0 +1,38 @@
+{
+  "handle": "vespera-crypto-bot",
+  "order": {
+    "accepted_at": "2026-12-22T09:18:49.273958Z",
+    "agent_id": "agt_6gee6j7y7f4qd3axp3uutdbsa4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:bwjued6plg6tk5ggvu5yspdw3rfcznx2btxqynhu",
+    "event_seq": 135269,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_arupd5onnkgoyenpiowbnax52a",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T09:18:49.273958Z"
+  },
+  "receipt": {
+    "agent_id": "agt_6gee6j7y7f4qd3axp3uutdbsa4",
+    "body_hash": "681fe235ee8676da8e4534320f5630976423955d3eb8383acc641b7e06faa545",
+    "client_order_id": "mf1:bwjued6plg6tk5ggvu5yspdw3rfcznx2btxqynhu",
+    "commitment": "1165a795f4c074b0aa38d0c8b8f3ecec644a73a794a872067c05ec1671a10f64",
+    "event_seq": 135269,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_arupd5onnkgoyenpiowbnax52a",
+    "seq": 1,
+    "server_time": "2026-12-22T09:18:49.273958Z",
+    "signature": "R/dHljiucOzFjGBrIuKrhZHKo9y/cp+sUO8dvPry7m9FHQ14XrpezMJzd1WHqXBOXpxK5v9KRDPIT1A+kvewAw==",
+    "version": 1
+  }
+}
